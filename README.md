@@ -2,6 +2,8 @@
 
 Independent **security researcher** — electronic travel document authentication (**eMRTD / ePassport, ICAO 9303 & PKI**) and **self-hosted AI security infrastructure**. Chairman, VIATREE.
 
+→ **Full profile:** [VIATREE researcher homepage](https://claude.ai/artifact/WJmK2mjaqKgHeihvahsQcC) — research, projects, timeline and contact in one page.
+
 ---
 
 ### 📱 PLIEVA by VIATREE — remote iPhone console
@@ -100,4 +102,4 @@ The platform I'm building to turn security research into something usable — pa
 
 ---
 
-📧 303@viatreebot.com · 🌐 [viatreebot.com](https://viatreebot.com) · 💼 [linkedin.com/in/viatree](https://linkedin.com/in/viatree)
+📧 303@viatreebot.com · 👤 [Researcher homepage](https://claude.ai/artifact/WJmK2mjaqKgHeihvahsQcC) · 🌐 [viatreebot.com](https://viatreebot.com) · 💼 [linkedin.com/in/viatree](https://linkedin.com/in/viatree)
