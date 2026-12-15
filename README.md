@@ -8,15 +8,17 @@ Independent **security researcher** — electronic travel document authenticatio
 
 ### 📱 PLIEVA by VIATREE — remote iPhone console
 
-Device-security research turned into a working console: how far a stock, non-jailbroken iPhone can be legitimately reached from a Windows PC across arbitrary networks — no jailbreak, no exploit, no cable, developer-signed on owned hardware.
+Device-security research turned into a working console: how far a stock, non-jailbroken iPhone can be legitimately reached from a Windows PC across arbitrary networks — no jailbreak, no exploit, no cable, zero app installed on the phone.
 
 Existing iOS mirroring tools land in one of two buckets: view-only, or touch via Bluetooth pairing — which puts the computer in the same room as the phone. PLIEVA does neither. Screen and input travel over a single end-to-end encrypted link, so the PC and the phone never have to share a network.
 
-`iOS 26.5.2` · `live screen + touch injection` · `text input` · `hardware buttons` · `multi-terminal handover (~1s switchover)`
+`PLIEVA v5.1` · `iOS 17–27+` · `live screen + touch injection` · `text input` · `hardware buttons` · `multi-terminal handover (~1s switchover)`
 
 **Measured:** 108 minutes continuous with the phone off Wi-Fi on carrier data only — 205 probes, 2 failures, both inside the Wi-Fi→cellular handover. Not yet verified: tower handover with the phone physically off-site.
 
-Intended for my own devices only. Source not public.
+Windows 10/11 commercial release (v5.1). Source not public.
+
+→ [viatreebot.com/plieva](https://viatreebot.com/plieva)
 
 ---
 
@@ -102,4 +104,4 @@ The platform I'm building to turn security research into something usable — pa
 
 ---
 
-📧 303@viatreebot.com · 👤 [Researcher homepage](https://claude.ai/artifact/WJmK2mjaqKgHeihvahsQcC) · 🌐 [viatreebot.com](https://viatreebot.com) · 💼 [linkedin.com/in/viatree](https://linkedin.com/in/viatree)
+📧 elias@viatreebot.com · 👤 [Researcher homepage](https://claude.ai/artifact/WJmK2mjaqKgHeihvahsQcC) · 🌐 [viatreebot.com](https://viatreebot.com) · 💼 [linkedin.com/in/viatree](https://linkedin.com/in/viatree)
