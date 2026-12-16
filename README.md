@@ -6,6 +6,12 @@ Independent **security researcher** — electronic travel document authenticatio
 
 ---
 
+### 🛡️ Security advisories
+
+- **2026-12 · nMRTD** (.NET e-passport chip reader library): memory exhaustion DoS (CWE-789). Credited finder in [GHSA-7496-hrxc-7rg8](https://github.com/spallaro/nMRTD/security/advisories/GHSA-7496-hrxc-7rg8) · [write-up](https://github.com/Eginn-33/security-advisories)
+
+---
+
 ### 📱 PLIEVA by VIATREE — remote iPhone console
 
 Device-security research turned into a working console: how far a stock, non-jailbroken iPhone can be legitimately reached from a Windows PC across arbitrary networks — no jailbreak, no exploit, no cable, zero app installed on the phone.
